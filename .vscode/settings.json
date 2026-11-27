@@ -25,5 +25,6 @@
             "color": "#efd2d2",
             "backgroundColor": "#554444"
         }
-    ]
+    ],
+    "python-envs.defaultEnvManager": "ms-python.python:system"
 }
