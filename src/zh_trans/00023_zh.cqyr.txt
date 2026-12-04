@@ -34,7 +34,7 @@
 
 {Brūte$呼格}, {Caesaris$属格} {pater$主格} imperāvit ut {flōrem$对格} {puellae$与格} in {Italiā$夺格} dōnārēs.
 
-这样一来，拉丁语就可以通过格变化来表示单词在句子中的作用……
+　这样一来，拉丁语就可以通过格变化来表示单词在句子中的作用……
 
 {Brūte$布鲁图斯啊}, {pater$父亲} {imperāvit$命令了} {Caesaris$凯撒的} {ut$要} {dōnārēs$你给予} {flōrem$把花} {in Italiā$在意大利} {puellae$给少女}.
 
