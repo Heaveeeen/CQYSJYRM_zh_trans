@@ -26,5 +26,9 @@
             "backgroundColor": "#554444"
         }
     ],
-    "python-envs.defaultEnvManager": "ms-python.python:system"
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "[cqyr]": {
+        "editor.wordWrap": "on",
+        //"editor.wrappingStrategy": "advanced",
+    },
 }
